@@ -14,5 +14,6 @@ Java Redis sample
 | ------- | ------ | ----- | ---------- | 
 | Single node recover | Not tested | | |
 | Master slave recover | Not tested, currently standard cluster won't work with MasterSlaveConnection, will investigate https://github.com/lettuce-io/lettuce-core/wiki/Master-Slave | | |
+| Master slave connect | Exception encountered | use normal connection | https://github.com/lettuce-io/lettuce-core/issues/728 |
 | Cluster recover | LB is considered as one node, causing lots of MOVED response in multi-shard cluster, recreating won't help | No | https://github.com/lettuce-io/lettuce-core/issues/712 |
 
